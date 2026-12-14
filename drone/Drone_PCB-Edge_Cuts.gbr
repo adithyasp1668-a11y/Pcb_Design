@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.3*%
+%TF.CreationDate,2026-09-09T11:04:09+05:30*%
+%TF.ProjectId,Drone_PCB,44726f6e-655f-4504-9342-2e6b69636164,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.3) date 2026-09-09 11:04:09*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X99586437Y-65629072D02*
+X199386671Y-65629072D01*
+X199386671Y-145391751D01*
+X99586437Y-145391751D01*
+X99586437Y-65629072D01*
+M02*
